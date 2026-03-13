@@ -27,3 +27,4 @@ dist-ssr
 scraper/service-account.json
 scraper/.env
 .env
+.vercel
